@@ -1,0 +1,3 @@
+/home/andrey/Projects/Danilov_tasks/1_task/1_part/build/CMakeFiles/solver.dir
+/home/andrey/Projects/Danilov_tasks/1_task/1_part/build/CMakeFiles/edit_cache.dir
+/home/andrey/Projects/Danilov_tasks/1_task/1_part/build/CMakeFiles/rebuild_cache.dir

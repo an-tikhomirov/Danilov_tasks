@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/solver.dir/link.d CMakeFiles/solver.dir/src/main.cpp.o CMakeFiles/solver.dir/src/read_csr.cpp.o CMakeFiles/solver.dir/src/iluk_preconditioner.cpp.o CMakeFiles/solver.dir/src/bicg_iluk_solver.cpp.o -o solver  /home/andrey/Projects/Danilov_tasks/1_task/2_part/SPARSKIT2/libskit.a -lgfortran /usr/lib64/libblas.so
